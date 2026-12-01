@@ -1,6 +1,7 @@
 import { HeartMark } from './HeartMark'
+import type { Translation } from '../i18n'
 
-export function AcceptedScene() {
+export function AcceptedScene({ t }: { t: Translation }) {
     return (
         <section className="relative z-10 flex min-h-svh flex-col items-center justify-center px-6 py-16 text-center">
             <div className="animate-bloom relative">
@@ -12,15 +13,15 @@ export function AcceptedScene() {
             </div>
 
             <p className="font-script animate-rise mt-8 text-4xl text-rose md:text-5xl [animation-delay:120ms]">
-                Forever yours
+                {t.acceptedEyebrow}
             </p>
 
             <h1 className="font-display animate-rise mt-4 max-w-2xl text-5xl font-medium leading-[1.05] tracking-tight text-wine md:text-7xl [animation-delay:220ms]">
-                Yay — love you too
+                {t.acceptedTitle}
             </h1>
 
             <p className="animate-rise mx-auto mt-5 max-w-md text-base font-light leading-relaxed text-wine/70 md:text-lg [animation-delay:320ms]">
-                The softest yes. The brightest day. You made this moment bloom.
+                {t.acceptedSubtitle}
             </p>
         </section>
     )
